@@ -1,0 +1,21 @@
+@dream The kitchen {
+    .debug Player:#state.playerIs Receptionist:#state.receptionistIs
+    
+    // this is where you climb into the aircon vent
+    You're in a kitchen. You haven't eaten in ages. The emptiness in your stomach calls for something.
+    There it is again.
+    ...
+    The incessent hum.
+
+    $ It's coming from the refrigerator {
+        You walk to the hulking white blob and pull open the door.
+
+        .exit
+    }
+
+    $ It's something else {
+        
+
+        .exit
+    }
+}

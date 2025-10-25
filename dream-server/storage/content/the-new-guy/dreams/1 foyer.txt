@@ -1,0 +1,107 @@
+@dream A foyer {
+    The soft hum of an airconditioned foyer.
+    |
+
+    ? state.receptionistIs {
+        dead {
+            The receptionist's desk is empty except for a telephone, no flowers, no stationary, no hastily hidden lunch box.
+
+            $wait-for-noise
+        }
+
+        alive {
+            ? state.playerIs != killer {
+                A young woman greets you.
+                  "Welcome to NuYoDyne! How may I help you?"
+            }
+
+            ? state.playerIs {
+                neutral {
+                    $ Say hello {
+                        You start, "Hello, my name is...", but the woman interrupts you, "Ah yes! We're expecting you. Welcome. It's your first day!"
+                          "Please," she pushes her chair back and smooths down her skirt.
+                          "Follow me."
+
+                        $ Follow her {
+                            .enter dreams.conference-room
+                        }
+                    }
+                }
+
+                target {
+                    $ "I've been here before" {
+                        She smiles, "Yes. I'll call him."
+                        She dials a number without looking at the telephone keypad.
+                        ...
+                        She smiles.
+                        ...
+                        And then, static on the line and a click.
+                          "Alrighty," her gleaming white smile concludes, "Almost ready."
+                        She gets up and waves at you to follow her.
+
+                        .read @target-chapter1
+                        .state.receptionistIs = dead
+                        .dreams.foyer.available = no
+                        .dreams.hallway.available = yes
+                        .exit
+                    }
+                }
+
+                killer {
+                    "Welcome to NuYoDyne! How may I help you?"
+                    Does she not recognise you?
+
+                    $ Lean in and say hello {
+                        "Hey darlin'. Is he here?"
+                        The woman giggles.
+                          "He is, isn't he?" you continue as you turn towards your destination.
+
+                        $ Walk to the conference room {
+                            .enter dreams.conference-room
+                        }
+                    }
+                }
+            }
+            
+        }
+    }
+
+}
+
+$wait-for-noise A muffled noise? {
+    You spin around but there's nothing but an ocean of carpet in all directions.
+
+    $ Wait by the desk {
+        A minute passes...
+        Then. The telephone.
+
+        $ Answer it {
+            The voice,
+              "Ah, finally. We can speak."
+            
+            .dreams.foyer.available = no
+            .dreams.hallway.available = yes
+            .state.playerIs = target
+
+            .read @target-chapter2
+            .exit
+        }
+
+        $ Ignore it {
+            The ringing telephone echoes into nothing.
+
+            $walk-left
+            $walk-right
+        }
+    }
+
+    $walk-left Walk down the passage to the left {
+        .weapon.type = knife
+        .enter hallway
+    }
+
+    $walk-right Walk down the passage to the right {
+        .weapon.type = axe
+        .enter hallway
+    }
+}

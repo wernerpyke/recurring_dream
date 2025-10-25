@@ -1,0 +1,54 @@
+@dream Lunch in the City
+The city by day; another lunch time appointment but no guests have arrived.
+To the left a plate glass window, pedestrians tined blue by the glass. Towards the door a woman waits to be seated.
+...
+And then, again the voice; the young girl - her hair wet.
+
+$look
+$walk
+--
+
+@vial A glass vial
+You remember that it is made of glass but its contents remains unknown.
+--
+
+$look Look out of the window
+By looking towards the window the people in the restaurant become nothing more than the hum of a machine.
+
+?inventory.contains.vial = no
+$reach
+?-
+$walk
+--
+
+$reach Reach into your pocket
+In your coat pocket, a cool glass vial but you are unable to close your hand around it.
+
+!inventory.vial = @vial
+!inventory.vial.pillCount = 0
+!inventory.vial.inspect = It is empty
+
+$look
+$walk
+--
+
+$walk Get up and walk towards the girl
+As soon as you push your chair back across the wooden floor the girl notices you and dives in underneath the nearest table's linen cloth.
+
+$chase 
+--
+
+$chase Chase after her
+You rush through the tables to where the girl disappeared. Cutlery crashes behind you.
+...
+Once you drop onto your knees and crawl through the linen curtain of the table cloth the world turns to tree trunks of wooden and human legs.
+Frantically you crawl after her but she remains always ahead of you leaving a trail of water glistening on the polished floor.
+
+!inventory.mother.narration << The girl with the wet hair is afraid of you.
+!dreams.lunch-in-the-city.available = no
+
+!read @chapter2
+
+!exit
+--
+

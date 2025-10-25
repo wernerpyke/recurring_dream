@@ -1,0 +1,11 @@
+@chapter The life of Chelsea
+
+The life of a young woman through the lens of social media. I spend less than five minutes looking through her various posts.
+Projections of confidence in the images do nothing to hide the uncertainty at the core.
+If she wasn't already lost a year ago then she'll be lost within the year. 
+There's no point in talking to her friends - they know no better than her father where she is.
+Her mother's acquantences - they know.
+
+!dreams.walk-in-the-park.available = yes
+
+--

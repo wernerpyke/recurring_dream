@@ -1,0 +1,10 @@
+@dream The conference room {
+    .debug Player:#state.playerIs Receptionist:#state.receptionistIs Weapon:#inventory.weapon.title
+
+    // Player:neutral Receptionist:killer
+    // Player:neutral Receptionist:dead
+
+    $ Exit {
+        .exit
+    }
+}

@@ -1,0 +1,6 @@
+@chapter Garden of Eden {
+    In the garden of the morning star.
+
+    .dreams.garden.available = no
+    .dreams.conference-room-end.available = yes
+}

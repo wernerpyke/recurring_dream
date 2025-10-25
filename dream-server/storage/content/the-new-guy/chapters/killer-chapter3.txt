@@ -1,0 +1,8 @@
+@chapter My grandfather's farm {
+    The horses would always bolt their encampment. No matter how many times we'd go and collect them together, brush them, feed them.
+    The horses would always bolt.
+    They did not want to be contained.
+
+    .dreams.hallway.available = no
+    .dreams.kitchen.available = yes
+}

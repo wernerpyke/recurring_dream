@@ -1,0 +1,130 @@
+@dream An indoor garden {
+    // this is where you meet the man
+    .debug Player:#state.playerIs Receptionist:#state.receptionistIs Weapon:#inventory.weapon.title
+
+    You're in an indoor garden. Vines cascade from the vaulted ceiling. Orchids shoulder up to shrubs bathed in the haze of a fine mist that hisses from an overhead sprinkler system.
+    At the far end of the room a person is hunched over a table; a broad brimmed hat obfuscates the face.
+
+    .didSayHello = 0
+
+    $ Say Hello {
+        "Hello?" you inquire.
+        No reply.
+
+        .didSayHello = 1
+
+        $ Again {
+            You wait a beat and then call out, "Hello? Can you hear me?"
+            The hat tilts slightly to the side.
+              "I can hear you just fine," a man's voice.
+
+            .didSayHello = 2
+
+            $approach
+        }
+
+        $approach
+    }
+
+    $approach
+}
+
+$approach Walk closer {
+    ? didSayHello {
+        0 {
+            The floor is cold and wet.
+            You look down and realise that you are barefoot. A sense of cool relief washes over your feet and up your legs.
+              "I'm so glad you made it," a woman's voice. "I always could rely on you."
+            |
+            The woman turns around, smiling. Under the hat and the gentle creases of her aged face you recognise the receptionist who welcomed you on your first day.
+              "You know," she continues, "there are not many people who can do this job - keep this place going - for as long as I have."
+
+            .state.receptionistIs = killer
+            .willIdentifyAs = mother
+
+            $ask-identity
+        }
+
+        1 {
+            You take a step towards the gardener, leaves crunch under your foot.
+              "You always were impatient. That's ok, me too," a man's voice.
+
+            .willIdentifyAs = gardener
+            $ask-identity
+        }
+        
+        2 {
+            You take a step towards the gardening man, leaves crunch under your foot.
+              "I said," he halts you, "I can hear you just fine."
+            
+            $ Walk closer {
+                With each step the crunching pile of leaves grow thicker. By the time that you are a few steps away from the man you've sunk into the leaves up to your knees.
+                .willIdentifyAs = killer
+
+                $ask-identity
+            }
+
+            $ask-identity
+        }
+
+    }
+}
+
+$ask-identity "Who are you?" {
+    .debug Player:#state.playerIs Receptionist:#state.receptionistIs
+
+    ? willIdentifyAs {
+        killer {
+            The words have barely left your lips when the man spins around - gleaming gardening shears in his hand.
+              "I said!" his eyes flash like the steel of the shears.
+              "Just fine!"
+            The cold steel plunges through your ribs. You're filled with a cold emotion.
+            Relief.
+
+            .die
+        }
+
+        mother {
+            // Killer is mother
+            "Oh Adam," she touches your face with her gloved hand, "You're such a dear boy."
+
+            .read @neutral-chapter3
+            .exit
+        }
+
+        gardener {
+            The man turns around. He's old enough to be your father but his skin glows with youthful vigour.
+              "I'm the gardener," he says and spreads his arms wide, "And the repairman."
+            He holds up a gleaming set of gardening shears, "Gotta have the right tools for the job," and smiles.
+
+            .read @neutral-chapter3
+            .exit
+        }
+
+        {
+            // Killer is father and receptionist is dead
+            "You know," the man continues, "I built this place; decades it's been."
+            You sense a tenderness in his voice.
+
+            $ "It's beautiful" {
+                "I was hoping you'd say that."
+                
+                .state.playerIs = killer
+                .state.receptionistIs = alive
+                .read @killer-chapter4
+                .exit
+            }
+
+            $ "I keep on ending up here." {
+                "But I don't know where 'here' is," you continue.
+                The man turns to face you. There's something familiar about his smile.
+                  "Well," he says and spreads his arms wide, "It's yours. It's for you."
+
+                .read @neutral-chapter3
+                .exit
+            }
+
+        }
+    }
+
+}

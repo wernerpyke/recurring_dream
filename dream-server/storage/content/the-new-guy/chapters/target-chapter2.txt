@@ -1,0 +1,7 @@
+@chapter The lamb {
+    For He calls Himself a LambHe is meek, and He is mild, He became a little child.
+      "LambHe is meek; enduring injury with patience and without resentment."
+
+    .dreams.foyer.available = no
+    .dreams.hallway.available = yes   
+}

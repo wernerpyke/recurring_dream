@@ -1,0 +1,10 @@
+@dream A windy ledge {
+    // this is where you see the murder of the receptionist
+    .debug Player:#state.playerIs Receptionist:#state.receptionistIs Weapon:#inventory.weapon.title
+    
+    You're on a ledge
+
+    $ Exit {
+        .exit
+    }
+}

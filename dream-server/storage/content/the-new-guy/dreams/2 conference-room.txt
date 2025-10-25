@@ -1,0 +1,71 @@
+@dream The conference room {
+
+    ? state.playerIs != killer {
+        The woman leads you into an all-glass conference room. Once she's made sure that you're comfortable she smiles, "He'll be with you shortly."
+
+        $ Take a seat facing the door {
+            There is a glass of water at the other end of the table. It seems to want you to reach for it. 
+            $time-passes
+        }
+
+        $ Take a seat facing away from the door {
+            Why so timid?
+
+            .state.playerIs = target
+            $time-passes
+        }
+        
+    }
+
+    ? state.playerIs = killer {
+        The all-glass room hums and buzzes its welcome to you.
+        The receptionist smiles, "He'll be with you soon."
+
+        $ Take a seat facing the door {
+            Time passes...
+            You hear his voice?
+            Perhaps it is just a whisper in the air conditioning vent.
+
+            .dreams.foyer.available = no
+            .dreams.conference-room.available = no
+            .dreams.hallway.available = yes
+            
+            .read @killer-chapter2
+
+            .exit
+        }
+
+    }
+    
+}
+
+
+$time-passes Time passes {
+    A fly buzzes against the glass of one of the windows.
+
+    ? state.playerIs = target {
+        A noise. Behind you.
+        A blinding white light.
+        .die
+    }
+
+    ? state.playerIs != target {
+        You're filled with a desire to kill the fly.
+
+        $ Kill the fly {
+            It squirms then dies then crumbles into dust.
+
+            .state.playerIs = killer
+
+            .read @killer-chapter1
+            .die
+        }
+
+        $ Resist the urge to kill {
+            It continues to buzz against the glass, its wings cutting at the dull hum from the airconditioning vent in the roof.
+
+            .read @target-chapter1
+            .exit
+        }
+    }
+}

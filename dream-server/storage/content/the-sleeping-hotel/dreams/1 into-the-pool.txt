@@ -1,0 +1,54 @@
+@dream Into the pool
+
+A stretch of glass, the darkness above..
+The grass that surrounds the pond has turned blue in the cold.
+
+! hasLookedIntoTheWater = no
+
+$look
+$swim
+--
+
+@mother A young girl
+She seems to be no more than eleven or twelve years old; perhaps even younger.
+--
+
+$look Look into the water
+The surface reflects nothing, no light escapes.
+
+! hasLookedIntoTheWater = yes
+
+$swim
+--
+
+$swim Wade into the pool
+
+?hasLookedIntoTheWater = no
+The water is freezing.
+It's too cold.
+
+!exit
+
+?hasLookedIntoTheWater = yes
+The water is freezing but the darkness pulls you in...
+
+$dive
+--
+
+$dive Dive down into the water
+You swim downwards, pulling against the curtains of black water.
+As you begin to strain for air you hear it; a voice.
+
+$diveDeeper
+--
+
+$diveDeeper Reach for the voice
+  "I don't know why I'm here."
+...
+The face of the girl fades...
+
+!inventory.mother = @mother
+!dreams.into-the-pool.available = no
+!read @chapter1
+!exit
+--

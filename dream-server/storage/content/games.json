@@ -1,0 +1,25 @@
+[
+   {
+      "tag" : "the-new-guy",
+      "title" : "The New Guy",
+      "dreams" : [
+         { "tag" : "foyer", "file" : "1 foyer" },
+         { "tag" : "conference-room", "file" : "2 conference-room" },
+         { "tag" : "hallway", "file" : "3 hallway" },
+         { "tag" : "kitchen", "file" : "4 kitchen" },
+         { "tag" : "garden", "file" : "4 garden" },
+         { "tag" : "ledge", "file" : "4 ledge" },
+         { "tag" : "vent", "file" : "5 vent" },
+         { "tag" : "conference-room-end", "file" : "6 conference-room-end" }
+      ]
+   }, 
+   {
+      "tag" : "the-sleeping-hotel",
+      "title" : "The Sleeping Hotel",
+      "dreams" : [
+         { "tag" : "into-the-pool", "file" : "1 into-the-pool" },
+         { "tag" : "lunch-in-the-city",  "file" : "2 lunch-in-the-city" },
+         { "tag" : "walk-in-the-park", "file" : "3 walk-in-the-park" }
+      ]
+    }
+ ]

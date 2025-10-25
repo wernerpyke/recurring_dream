@@ -1,0 +1,40 @@
+@game The New Guy {
+    .game.image = game-logo.png
+    
+    It's my first day.
+
+    @dream foyer
+    @dream conference-room
+    @dream hallway
+    @dream kitchen
+    @dream garden
+    @dream ledge
+    @dream vent
+    @dream conference-room-end
+
+    .dreams.foyer.available = yes
+    .dreams.conference-room.available = no
+    .dreams.hallway.available = no
+    .dreams.kitchen.available = no
+    .dreams.garden.available = no
+    .dreams.ledge.available = no
+    .dreams.conference-room-end.available = no
+    .dreams.vent.available = no
+
+    @chapter target-chapter1 How did I get here?
+    @chapter target-chapter2 The lamb
+    @chapter neutral-chapter3 Garden of Eden
+
+    @chapter killer-chapter1 How did I get here?
+    @chapter killer-chapter2 The way to Bethlehem
+    @chapter killer-chapter3 My grandfather's farm
+    @chapter killer-chapter4 Garden of Eden 
+
+    @weapon Empty hand {
+        Five fingers
+    }
+    .weapon.type = hand
+
+    .state.receptionistIs = alive
+    .state.playerIs = neutral
+}

@@ -1,0 +1,12 @@
+@chapter It's always the same
+
+It's always the same; the parents, the show of unity.
+ "She's never done this before."
+ "It's not like her."
+The husband speaks after the wife, confirming her sentiment.
+ "If you're speaking to me then I assume that you've already exhausted the other avenues; friends, school, others in her circle."
+I don't bother adding 'police' to the list of places they might've gone to look for their disappeared daughter. The couple's clothes and unfamiliarity with not being in control makes it clear that they themselves would never be required to stoop so low as to engage with the police.
+
+! dreams.lunch-in-the-city.available = yes
+
+--

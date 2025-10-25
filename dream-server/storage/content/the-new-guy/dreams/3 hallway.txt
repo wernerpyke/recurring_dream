@@ -1,0 +1,129 @@
+@dream A hallway {
+
+    .debug Player:#state.playerIs Receptionist:#state.receptionistIs
+
+    The hallway ahead of you stretches and bends into the distance.
+
+    ? state.playerIs {
+        
+        killer {
+            You see, lying on the carpet, a woman's shoe.
+
+            $pursue
+        }
+
+        {
+            ? chapters.target-chapter2.read {
+                yes {
+                    ? state.playerIs {
+                        neutral {
+                            You see, on the carpet, a scarlet ribbon unfurling into the distance...
+
+                            $walk-to-ribbon
+                        }
+
+                        target {
+                            You see, in the distance, an open window...
+
+                            $walk-to-window
+                        }
+                    }
+                }
+                no {
+                    The walls are closing in...
+
+                    $ Run {
+                        .read @target-chapter2
+                        .exit
+                    }
+                }
+                
+            }
+        }
+    }
+}
+
+$pursue Pick up the shoe {
+    Its spiked heel has all but broken off.
+
+    $ Drop the shoe {
+        The shoe drops but makes no sound. When you look down it has been sucked down and through the carpet.
+        There is blood on your hand.
+
+        .weapon.type = hand
+        .weapon.title = A bloody hand
+        .weapon.narration = I cut myself on the fence at my grandfather's farm.
+        .inventory.weapon = @weapon
+
+        .read @killer-chapter3
+
+        .exit
+    }
+
+    $ Tear the heel from the shoe {
+        You feel its weight in your hand as you continue to walk down the hallway.
+        You walk towards the hum of the air conditioner and can breathe freely again.
+
+        .weapon.type = knife
+        .weapon.title = A bloody knife
+        .weapon.narration = It has remained sharp no matter how many times I've used it.
+        .inventory.weapon = @weapon
+        // the player will remember this
+
+        $ ... {
+            Further down the looping passage, tunneling towards the humming machine.
+            You see her...
+            Crawling.
+
+            .dreams.hallway.available = no
+            .dreams.kitchen.available = yes
+
+            .exit
+        }
+    }
+}
+
+$walk-to-ribbon Walk towards it {
+    As you approach the ribbon you see that it curves and widens until it stretches the full width of the hallway; a red carpet welcoming you.
+    |
+    Then, you feel a weight in your hand.
+
+    $ Look down {
+        A blade...
+
+        ? weapon.type {
+            knife {
+                .weapon.title = A pocket knife
+                .weapon.narration = Its wooden handle is dull with age.
+            }
+            axe {
+               .weapon.title = A fireman's axe
+                .weapon.narration = The plastic handle sits well in your hand.
+            }
+        }
+        
+        .inventory.weapon = @weapon
+        // the player will remember this
+
+        .dreams.hallway.available = no
+        .dreams.garden.available = yes
+
+        .exit
+    }
+}
+
+$walk-to-window Walk towards it {
+    The open window beckons you, promising fresh air.
+    The humming air conditioner's stale air stifening. Vomit pushes up into your throat.
+
+    .weapon.type = window
+    .weapon.title = A plate glass window
+    .weapon.narration = The fly buzzed against the plate glass window.
+    .inventory.weapon = @weapon
+    // the player will remember this
+
+    .dreams.hallway.available = no
+    .dreams.ledge.available = yes
+
+    .exit
+}

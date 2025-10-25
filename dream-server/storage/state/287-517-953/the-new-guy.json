@@ -1,0 +1,93 @@
+{
+  "dreams": [
+    {
+      "tag": "foyer",
+      "available": false
+    },
+    {
+      "tag": "conference-room",
+      "available": false
+    },
+    {
+      "tag": "hallway",
+      "available": false
+    },
+    {
+      "tag": "kitchen",
+      "available": true
+    },
+    {
+      "tag": "garden",
+      "available": false
+    },
+    {
+      "tag": "ledge",
+      "available": false
+    },
+    {
+      "tag": "vent",
+      "available": false
+    },
+    {
+      "tag": "conference-room-end",
+      "available": false
+    }
+  ],
+  "chapters": [
+    {
+      "tag": "target-chapter1",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "target-chapter2",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "neutral-chapter3",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "killer-chapter1",
+      "available": true,
+      "read": true
+    },
+    {
+      "tag": "killer-chapter2",
+      "available": true,
+      "read": true
+    },
+    {
+      "tag": "killer-chapter3",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "killer-chapter4",
+      "available": false,
+      "read": false
+    }
+  ],
+  "inventory": [
+    {
+      "tag": "weapon",
+      "title": "A bloody knife",
+      "narration": [
+        "It has remained sharp no matter how many times I've used it."
+      ],
+      "type": "knife"
+    }
+  ],
+  "state": [
+    {
+      "tag": "receptionistIs",
+      "value": "alive"
+    },
+    {
+      "tag": "playerIs",
+      "value": "killer"
+    }
+  ]
+}

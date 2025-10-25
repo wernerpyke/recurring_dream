@@ -1,0 +1,9 @@
+{
+  "parser": "babel-eslint",
+  "extends": "standard",
+  "rules": {
+    "space-before-function-paren": 0,
+    "padded-blocks": 0,
+    "no-undef": 0
+  }
+}

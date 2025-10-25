@@ -1,0 +1,84 @@
+{
+  "dreams": [
+    {
+      "tag": "foyer",
+      "available": true
+    },
+    {
+      "tag": "conference-room",
+      "available": false
+    },
+    {
+      "tag": "hallway",
+      "available": false
+    },
+    {
+      "tag": "kitchen",
+      "available": false
+    },
+    {
+      "tag": "garden",
+      "available": false
+    },
+    {
+      "tag": "ledge",
+      "available": false
+    },
+    {
+      "tag": "vent",
+      "available": false
+    },
+    {
+      "tag": "conference-room-end",
+      "available": false
+    }
+  ],
+  "chapters": [
+    {
+      "tag": "target-chapter1",
+      "available": true,
+      "read": true
+    },
+    {
+      "tag": "target-chapter2",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "neutral-chapter3",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "killer-chapter1",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "killer-chapter2",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "killer-chapter3",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "killer-chapter4",
+      "available": false,
+      "read": false
+    }
+  ],
+  "inventory": [],
+  "state": [
+    {
+      "tag": "receptionistIs",
+      "value": "dead"
+    },
+    {
+      "tag": "playerIs",
+      "value": "neutral"
+    }
+  ]
+}

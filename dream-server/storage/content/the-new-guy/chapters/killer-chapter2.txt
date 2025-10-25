@@ -1,0 +1,10 @@
+@chapter The way to Bethlehem {
+    Say the words again,
+      "The blood-dimmed tide is loosed, and everywhere   
+      The ceremony of innocence is drowned;
+      The best lack all conviction, while the worst   
+      Are full of passionate intensity.
+
+      Surely some revelation is at hand;
+      Surely the Second Coming is at hand."
+}

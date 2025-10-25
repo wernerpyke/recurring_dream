@@ -1,0 +1,80 @@
+{
+  "dreams": [
+    {
+      "tag": "foyer",
+      "available": false
+    },
+    {
+      "tag": "conference-room",
+      "available": false
+    },
+    {
+      "tag": "hallway",
+      "available": false
+    },
+    {
+      "tag": "kitchen",
+      "available": false
+    },
+    {
+      "tag": "garden",
+      "available": true
+    },
+    {
+      "tag": "ledge",
+      "available": false
+    }
+  ],
+  "chapters": [
+    {
+      "tag": "target-chapter1",
+      "available": true,
+      "read": true
+    },
+    {
+      "tag": "target-chapter2",
+      "available": true,
+      "read": true
+    },
+    {
+      "tag": "killer-chapter1",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "killer-chapter2",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "killer-chapter3",
+      "available": false,
+      "read": false
+    },
+    {
+      "tag": "killer-chapter4",
+      "available": false,
+      "read": false
+    }
+  ],
+  "inventory": [
+    {
+      "tag": "weapon",
+      "title": "A pocket knife",
+      "narration": [
+        "Its wooden handle is dull with age."
+      ],
+      "type": "knife"
+    }
+  ],
+  "state": [
+    {
+      "tag": "receptionistIs",
+      "value": "dead"
+    },
+    {
+      "tag": "playerIs",
+      "value": "neutral"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+@dream A walk in the park
+Autumn has come early this year; particularly wet and silent.
+The lithium capsules in your coat pocket are there from last year.
+...
+The grassy knoll down which, as children, you rolled in that distant town.
+Where is #inventory.mother.title?
+
+$climb
+--
+
+$climb Climb the hill
+The hill seems to grow and stretch with each step. Your boots sink into the sludge.
+...
+The wet glint of the vial; you reach for it and vaguely understand that the capsules in your pocket belong to it.
+
+!inventory.vial.pillCount = 3
+!inventory.vial.title = Lithium capsules
+!inventory.vial.narration = The glass vial holds the pills that used to be so precious to you.
+!inventory.vial.inspect = It contains #pillCount capsules
+
+$swallow
+--
+
+$swallow Swallow a pill
+
+! inventory.vial.pillCount - 1
+
+? inventory.vial.pillCount > 1
+Gulp... there's #inventory.vial.pillCount left...
+$swallow
+?-
+
+? inventory.vial.pillCount = 1
+Gulp... Only one more left...
+$swallow
+?-
+
+? inventory.vial.pillCount = 0
+Gulp... The vial remains empty in your hand
+
+!inventory.vial.inspect = The vial is empty, fragile enough to crush.
+
+!exit
+--

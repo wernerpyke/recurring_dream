@@ -1,0 +1,18 @@
+@game The Sleeping Hotel {
+    .game.image = game-logo.png
+
+    At the far end of the beach, through the fog and the darkness lies the Sleeping hotel; anchored to the coast, glowing like an ocean liner without a destination.
+
+    @dream into-the-pool
+    .dreams.into-the-pool.available = yes
+
+    @chapter chapter1 It's always the same
+
+    @dream lunch-in-the-city
+    .dreams.lunch-in-the-city.available = no
+
+    @chapter chapter2 The life of Chelsea
+
+    @dream walk-in-the-park
+    .dreams.walk-in-the-park.available = no
+}

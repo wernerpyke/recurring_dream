@@ -1,0 +1,23 @@
+@game Test {
+    Hello
+
+    ? test = yes {
+        Test is one
+    }
+
+    ? test {
+        1 {
+            Test is one
+        }
+
+        2 {
+            Test is two
+        }
+
+        {
+            Something else
+        }
+    }
+
+    
+}

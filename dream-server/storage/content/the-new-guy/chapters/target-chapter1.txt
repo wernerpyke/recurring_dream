@@ -1,0 +1,5 @@
+@chapter How did I get here? {
+    My dad said I would be great one day. He died too early.
+
+    .state.receptionistIs = dead
+}
